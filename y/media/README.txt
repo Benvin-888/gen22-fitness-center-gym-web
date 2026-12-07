@@ -1,0 +1,1 @@
+Add GEN 22-owned or properly licensed workout videos here when supplied. The V5 gallery page has a dedicated video spotlight section ready for integration.

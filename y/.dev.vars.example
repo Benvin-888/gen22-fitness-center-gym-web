@@ -1,0 +1,8 @@
+# Local development only. Copy this file to .dev.vars and fill values privately.
+# Never commit .dev.vars or expose tokens in frontend JavaScript.
+IG_APP_ID=
+IG_APP_SECRET=
+IG_REDIRECT_URI=http://localhost:8788/api/instagram/callback
+IG_CONNECT_SECRET=
+# Optional alternative when you are not using the OAuth flow:
+IG_ACCESS_TOKEN=
